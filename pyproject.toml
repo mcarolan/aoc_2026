@@ -1,0 +1,23 @@
+[project]
+name = "aoc-2026"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Martin Carolan",email = "martin@carolan.email"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "aoc_2026", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+test = [
+    "pytest (>=9.2.0,<10.0.0)"
+]
